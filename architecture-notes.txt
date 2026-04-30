@@ -1,0 +1,15 @@
+1. Authentication:
+JWT would be used for secure login and protected APIs.
+
+2. Roles:
+Two roles: Teacher and Principal.
+Teacher uploads content, Principal approves/rejects.
+
+3. Database:
+Would include Users, Content, and Scheduling tables.
+
+4. Scheduling Logic:
+Content rotates using time-based modulo logic.
+
+5. Scalability:
+Can use Redis caching for faster response.
